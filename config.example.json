@@ -1,0 +1,22 @@
+{
+  "clients": [
+    "Client-A",
+    "Client-B"
+  ],
+  "categories": [
+    "Security Alert",
+    "Device Not Reporting",
+    "Other"
+  ],
+  "statuses": [
+    "Open",
+    "Pending Client",
+    "Closed"
+  ],
+  "severities": [
+    "Critical",
+    "High",
+    "Medium",
+    "Low"
+  ]
+}
